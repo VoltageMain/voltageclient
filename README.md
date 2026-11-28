@@ -18,6 +18,114 @@ Client-side utility mod for Minecraft 26.2 on Fabric.
 |---|---|
 | ![In-game HUD with watermark, target info and music player](docs/screenshots/photo1.jpg) | ![In-game HUD with keybinds, effects and ESP](docs/screenshots/photo2.jpg) |
 
+## Features
+
+142 modules grouped by category. Expand a category to see the list.
+
+<details>
+<summary><b>Combat</b> (20)</summary>
+
+| | | |
+|:--|:--|:--|
+| AimAssist | AimBot | AnchorAura |
+| AntiBot | Aura | AutoCerberus |
+| AutoCrystal | AutoGapple | AutoPotion |
+| AutoSwap | AutoThrow | AutoTotem |
+| ElytraMace | Rich | TpAura |
+| TpsSync | TriggerBot | TripleSwap |
+| Velocity | WTap |  |
+
+</details>
+
+<details>
+<summary><b>Movement</b> (21)</summary>
+
+| | | |
+|:--|:--|:--|
+| AirStuck | Blink | ClickTP |
+| ElytraBoost | ElytraFly | ElytraSpeed |
+| Flight | FreeCam | GrimGlide |
+| Gui Move | HighJump | NoSlow |
+| NoWeb | Phase | PhaseTP |
+| Scaffold | Speed | Spider |
+| Sprint | Strafev2 | TargetStrafe |
+
+</details>
+
+<details>
+<summary><b>Visuals</b> (66)</summary>
+
+| | | |
+|:--|:--|:--|
+| AFK Camera | Ambience | AnchorFX |
+| Armor | Arrows | AspectRatio |
+| Beautifully | BoxEsp | Bubbles |
+| Cigar Emote | ClawdPet | ClientSounds |
+| ColorPlus | Cooldowns | CustomChat |
+| CustomModels | EntityEsp | FakeRotation |
+| FireFly | FrameSync | FreeLook |
+| FullBright | GlowKill | HitColor |
+| HitPop | HoleESP | ItemPhysics |
+| Jellyfish | JumpCircles | KeyBinds |
+| KillEffect | Larp | Lighting |
+| Lightning | Lyrics3D | MotionBlur |
+| MusicHud | Nametags | NarutoRun |
+| NightMode | Particles | Potions |
+| Predictions | PrismShards | RainCircles |
+| RayTrace | Removals | RiftSparks |
+| Saturation | SeeInvisibles | ServerBinds |
+| ShaderESP | ShaderHands | SwingAnimations |
+| TargetESP | TargetHUD | TNTBOOM |
+| TNTTimer | Totem Skins | TotemPop |
+| Trails | ViewModel | Watermark |
+| WetWorld | WindFX | Zoom |
+
+</details>
+
+<details>
+<summary><b>Player</b> (15)</summary>
+
+| | | |
+|:--|:--|:--|
+| AuctionHelper | AutoAhSell | AutoArmor |
+| AutoBuy | AutoCollector | AutoEat |
+| AutoFish | AutoTool | ChestStealer |
+| FastBreak | FastExp | NoDelay Right Click |
+| NoInteract | NoJumpDelay | NoPush |
+
+</details>
+
+<details>
+<summary><b>PvE</b> (7)</summary>
+
+| | | |
+|:--|:--|:--|
+| AncientFarm | AppleFarm | AutoFarmRW |
+| AutoMine | AutoWarden | AutoZamok |
+| WarpFarm |  |  |
+
+</details>
+
+<details>
+<summary><b>Misc</b> (12)</summary>
+
+| | | |
+|:--|:--|:--|
+| AimTrainer | Anime | AutoAccept |
+| ClickPearl | ElytraHelper | Ktleave |
+| Music | NameProtect | Saper |
+| ServerHelper | StructureInfo | Telegram |
+
+</details>
+
+<details>
+<summary><b>Swords</b> (1)</summary>
+
+| | | |
+|:--|:--|:--|
+| Item Replacer |  |  |
+
+</details>
 ## Requirements
 
 - Minecraft 26.2
