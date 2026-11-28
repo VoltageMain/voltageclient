@@ -21,7 +21,7 @@ Client-side utility mod for Minecraft 26.2 on Fabric.
 ## Installation
 
 1. Install Fabric Loader for Minecraft 26.2.
-2. Put `voltage-client-1.0.jar` into the `mods` folder.
+2. Put `voltage-client-0.1.0.jar` into the `mods` folder.
 3. Start the game with the Fabric profile.
 
 Fabric API, Mod Menu, In-Game Account Switcher and ViaFabricPlus are bundled inside the jar, no extra downloads are needed.

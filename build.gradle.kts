@@ -5,7 +5,7 @@ plugins {
 import java.net.URI
 
 group = "dev.voltage"
-version = "1.0"
+version = "0.1.0"
 
 java {
     toolchain {
@@ -173,9 +173,9 @@ dependencies {
     compileOnly(files("libs/text2speech-1.19.12.jar"))
 }
 
-// Чистая сборка: остатков протектора (Luria/retrans) в сурсах больше нет,
-// поэтому костыль с --patch-module java.base удалён. Нужен JDK 25 (toolbox
-// Gradle скачает автоматически через Toolchain).
+// Clean build: the sources no longer contain any protector leftovers, so the
+// --patch-module java.base workaround is gone. JDK 25 is required (Gradle
+// downloads it automatically through the toolchain).
 tasks.withType<JavaCompile>().configureEach {
     options.encoding = "UTF-8"
     options.compilerArgs.add("-nowarn")
@@ -193,11 +193,11 @@ val assetIndexUrl = "https://piston-meta.mojang.com/v1/packages/9a622c23d8ff76c4
 val runDir = layout.projectDirectory.dir("run").asFile
 val assetsDir = runDir.resolve("assets")
 
-// Качает индекс и объекты ассетов Mojang в run/assets (пропускает существующие).
-// Нужно один раз для runClient; для игры через лаунчер не нужно (там свои ассеты).
+// Downloads the Mojang asset index and objects into run/assets (skips existing files).
+// Only needed once for runClient, the launcher has its own assets.
 tasks.register("downloadAssets") {
     group = "minecraft"
-    description = "Скачивает ассеты Minecraft $mcVersion в run/assets"
+    description = "Downloads Minecraft $mcVersion assets into run/assets"
     doLast {
         fun download(url: String, file: java.io.File) {
             file.parentFile.mkdirs()
@@ -209,7 +209,7 @@ tasks.register("downloadAssets") {
         assetsDir.resolve("objects").mkdirs()
         val indexFile = assetsDir.resolve("indexes/$assetIndexId.json")
         if (!indexFile.exists()) {
-            logger.lifecycle("Качаю индекс ассетов...")
+            logger.lifecycle("Downloading asset index...")
             download(assetIndexUrl, indexFile)
         }
         @Suppress("unchecked")
@@ -228,18 +228,18 @@ tasks.register("downloadAssets") {
             }
             download("https://resources.download.minecraft.net/${hash.substring(0, 2)}/$hash", dest)
             done++
-            if (done % 200 == 0) logger.lifecycle("Ассеты: скачано $done, пропущено $skipped...")
+            if (done % 200 == 0) logger.lifecycle("Assets: downloaded $done, skipped $skipped...")
         }
-        logger.lifecycle("Ассеты готовы: скачано $done, уже было $skipped.")
+        logger.lifecycle("Assets ready: downloaded $done, already present $skipped.")
     }
 }
 
-// Раскладывает моды в run/mods: наш clientJar (с вшитыми IAS/ViaFabricPlus/
-// fabric-api/modmenu) + sodium + mixinextras. Knot сам подхватывает mods
-// из папки, с classpath он моды не видит.
+// Lays out the mods in run/mods: our clientJar (with IAS/ViaFabricPlus/
+// fabric-api/modmenu bundled) plus sodium and mixinextras. Knot picks mods up
+// from the folder, it does not see them on the classpath.
 tasks.register<Copy>("copyMods") {
     group = "minecraft"
-    description = "Раскладывает моды в run/mods"
+    description = "Lays out the mods in run/mods"
     dependsOn("clientJar")
     from(tasks.named<Jar>("clientJar"))
     from(
@@ -251,11 +251,11 @@ tasks.register<Copy>("copyMods") {
     )
     into(runDir.resolve("mods"))
 }
-// Запуск клиента офлайн: все зависимости берутся из libs/, классы и ресурсы — из сурсов.
-// ./gradlew runClient  (первый запуск докачает ассеты и JDK 25)
+// Runs the client offline: dependencies come from libs/, classes and resources from the sources.
+// ./gradlew runClient  (the first run downloads the assets and JDK 25)
 tasks.register<JavaExec>("runClient") {
     group = "minecraft"
-    description = "Запуск клиента из сурсов (офлайн-зависимости из libs/)"
+    description = "Runs the client from sources (offline dependencies from libs/)"
     dependsOn("classes", "downloadAssets", "copyMods")
     classpath = files(sourceSets.main.get().output, fileTree("libs") { include("*.jar") })
     mainClass.set("net.fabricmc.loader.impl.launch.knot.KnotClient")
@@ -276,17 +276,17 @@ tasks.register<JavaExec>("runClient") {
     )
 }
 
-// Сборка джарки мода для лаунчера (PrismLauncher и т.п.):
+// Builds the mod jar for launchers such as PrismLauncher:
 // Fabric Loader 0.19.3 + Minecraft 26.2 + Java 25.
-// Зависимости из fabric.mod.json#jars вшиваются внутрь (Jar-in-Jar),
-// а рантайм-библиотеки (onnxruntime c нативниками win/linux, jsvg,
-// mediatransport4j) распаковываются в корень джарки из bundled-libs.
-// ./gradlew clientJar -> build/libs/voltage-client-*.jar положить в папку mods.
+// Dependencies listed in fabric.mod.json#jars are bundled inside (jar-in-jar),
+// runtime libraries (onnxruntime with win/linux natives, jsvg,
+// mediatransport4j) are unpacked into the jar root from bundled-libs.
+// ./gradlew clientJar -> put build/libs/voltage-client-*.jar into the mods folder.
 tasks.register<Jar>("clientJar") {
     group = "build"
-    description = "Собирает jar мода для установки в лаунчер"
+    description = "Builds the mod jar for launcher installation"
     archiveBaseName.set("voltage-client")
-    archiveVersion.set("1.0")
+    archiveVersion.set("0.1.0")
     duplicatesStrategy = DuplicatesStrategy.EXCLUDE
     from(sourceSets.main.get().output)
     from(zipTree("libs/voltage-bundled-libs.jar")) {
