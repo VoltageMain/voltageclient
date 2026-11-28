@@ -1,0 +1,22 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "voltage:item/totem/custom_vanilla",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": 16777215
+      },
+      {
+        "type": "minecraft:custom_model_data",
+        "index": 0,
+        "default": 4253311
+      },
+      {
+        "type": "minecraft:custom_model_data",
+        "index": 1,
+        "default": 4253311
+      }
+    ]
+  }
+}

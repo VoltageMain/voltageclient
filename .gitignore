@@ -1,0 +1,28 @@
+# Gradle
+.gradle/
+build/
+out/
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+
+# Minecraft run directory
+run/
+logs/
+crash-reports/
+
+# Vendored dependencies, distributed separately via GitHub Releases
+libs/
+
+# Local tooling and scratch files
+.codebuddy/
+.freebuff/
+copy/
+agent-*-test-*.txt
+*.log
+/*.png
+/*.jpg

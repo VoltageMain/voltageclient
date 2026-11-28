@@ -1,0 +1,42 @@
+﻿{
+  "schemaVersion": 1,
+  "id": "voltage",
+  "version": "1.0.0",
+  "name": "Voltage Client",
+  "description": "Client-side utility mod for Minecraft 26.2 on Fabric.",
+  "authors": [
+    "Voltage"
+  ],
+  "license": "MIT",
+  "icon": "assets/voltage/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "dev.voltage.Voltage"
+    ]
+  },
+  "accessWidener": "voltage.accesswidener",
+  "mixins": [
+    "voltage.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.18.4",
+    "minecraft": "~26.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  },
+  "jars": [
+    {
+      "file": "META-INF/jars/IAS-9.0.7-26.2-fabric.jar"
+    },
+    {
+      "file": "META-INF/jars/ViaFabricPlus-4.6.1.jar"
+    },
+    {
+      "file": "META-INF/jars/fabric-api-0.156.0+26.2.jar"
+    },
+    {
+      "file": "META-INF/jars/modmenu-20.0.1.jar"
+    }
+  ]
+}

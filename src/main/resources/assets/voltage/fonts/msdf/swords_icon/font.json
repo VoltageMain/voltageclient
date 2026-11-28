@@ -1,0 +1,38 @@
+{
+  "atlas": {
+    "type": "mtsdf",
+    "distanceRange": 12,
+    "distanceRangeMiddle": 0,
+    "size": 64,
+    "width": 256,
+    "height": 256,
+    "yOrigin": "bottom"
+  },
+  "metrics": {
+    "emSize": 1,
+    "lineHeight": 1.09,
+    "ascender": 0.8,
+    "descender": -0.2,
+    "underlineY": -0.1,
+    "underlineThickness": 0.05
+  },
+  "glyphs": [
+    {
+      "unicode": 65,
+      "advance": 1.0,
+      "planeBounds": {
+        "left": -0.078,
+        "bottom": -0.273,
+        "right": 1.078,
+        "top": 0.883
+      },
+      "atlasBounds": {
+        "left": 0.5,
+        "bottom": 0.5,
+        "right": 255.5,
+        "top": 255.5
+      }
+    }
+  ],
+  "kerning": []
+}

@@ -1,0 +1,93 @@
+{
+  "lighter_open": {
+    "subtitle": "subtitles.smoking_module.lighter_open",
+    "sounds": [
+      {
+        "name": "smoking_module:lighter_open_1",
+        "attenuation_distance": 14
+      },
+      {
+        "name": "smoking_module:lighter_open_2",
+        "attenuation_distance": 14
+      }
+    ]
+  },
+  "lighter_close": {
+    "subtitle": "subtitles.smoking_module.lighter_close",
+    "sounds": [
+      {
+        "name": "smoking_module:lighter_close_1",
+        "attenuation_distance": 14
+      },
+      {
+        "name": "smoking_module:lighter_close_2",
+        "attenuation_distance": 14
+      }
+    ]
+  },
+  "lighter_strike": {
+    "subtitle": "subtitles.smoking_module.lighter_strike",
+    "sounds": [
+      {
+        "name": "smoking_module:lighter_strike_1",
+        "attenuation_distance": 14
+      },
+      {
+        "name": "smoking_module:lighter_strike_2",
+        "attenuation_distance": 14
+      }
+    ]
+  },
+  "ignite": {
+    "subtitle": "subtitles.smoking_module.ignite",
+    "sounds": [
+      {
+        "name": "smoking_module:ignite_1",
+        "attenuation_distance": 14
+      },
+      {
+        "name": "smoking_module:ignite_2",
+        "attenuation_distance": 14
+      }
+    ]
+  },
+  "draw": {
+    "subtitle": "subtitles.smoking_module.draw",
+    "sounds": [
+      {
+        "name": "smoking_module:draw_1",
+        "attenuation_distance": 10
+      },
+      {
+        "name": "smoking_module:draw_2",
+        "attenuation_distance": 10
+      }
+    ]
+  },
+  "exhale": {
+    "subtitle": "subtitles.smoking_module.exhale",
+    "sounds": [
+      {
+        "name": "smoking_module:exhale_1",
+        "attenuation_distance": 10
+      },
+      {
+        "name": "smoking_module:exhale_2",
+        "attenuation_distance": 10
+      }
+    ]
+  },
+  "extinguish": {
+    "subtitle": "subtitles.smoking_module.extinguish",
+    "sounds": [
+      {
+        "name": "smoking_module:extinguish_1",
+        "attenuation_distance": 14
+      },
+      {
+        "name": "smoking_module:extinguish_2",
+        "attenuation_distance": 14
+      }
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "akrien_on": {
+    "sounds": ["voltage:akrien_on"]
+  },
+  "akrien_off": {
+    "sounds": ["voltage:akrien_off"]
+  },
+  "blop_on": {
+    "sounds": ["voltage:blop_on"]
+  },
+  "blop_off": {
+    "sounds": ["voltage:blop_off"]
+  },
+  "celestial_on": {
+    "sounds": ["voltage:celestial_on"]
+  },
+  "celestial_off": {
+    "sounds": ["voltage:celestial_off"]
+  },
+  "nursultan_on": {
+    "sounds": ["voltage:nursultan_on"]
+  },
+  "nursultan_off": {
+    "sounds": ["voltage:nursultan_off"]
+  },
+  "smooth_on": {
+    "sounds": ["voltage:smooth_on"]
+  },
+  "smooth_off": {
+    "sounds": ["voltage:smooth_off"]
+  },
+  "tech_on": {
+    "sounds": ["voltage:tech_on"]
+  },
+  "tech_off": {
+    "sounds": ["voltage:tech_off"]
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "voltage:item/totem/inferno_blade_1",
+    "layer1": "voltage:item/totem/inferno_blade_2"
+  }
+}

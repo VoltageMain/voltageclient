@@ -1,0 +1,86 @@
+{
+"atlas": {
+"type": "msdf",
+"distanceRange": 4,
+"distanceRangeMiddle": 0,
+"size": 52.8125,
+"width": 128,
+"height": 128,
+"yOrigin": "bottom"
+},
+"metrics": {
+"emSize": 1,
+"lineHeight": 1.09,
+"ascender": 0.8,
+"descender": -0.2,
+"underlineY": -0.1,
+"underlineThickness": 0.05
+},
+"glyphs": [
+{
+"unicode": 65,
+"advance": 1,
+"planeBounds": {
+"left": 0.0006923076923076899,
+"bottom": -0.2556213017751479,
+"right": 0.9853076923076924,
+"top": 0.8426035502958582
+},
+"atlasBounds": {
+"left": 0.5,
+"bottom": 69.5,
+"right": 52.5,
+"top": 127.5
+}
+},
+{
+"unicode": 66,
+"advance": 1,
+"planeBounds": {
+"left": -0.034344920557866206,
+"bottom": -0.21775147928994082,
+"right": 1.0260101090279328,
+"top": 0.8426035502958581
+},
+"atlasBounds": {
+"left": 53.5,
+"bottom": 71.5,
+"right": 109.5,
+"top": 127.5
+}
+},
+{
+"unicode": 67,
+"advance": 1,
+"planeBounds": {
+"left": 0.05012721893491125,
+"bottom": -0.1988165680473373,
+"right": 0.9968727810650888,
+"top": 0.842603550295858
+},
+"atlasBounds": {
+"left": 0.5,
+"bottom": 13.5,
+"right": 50.5,
+"top": 68.5
+}
+},
+{
+"unicode": 68,
+"advance": 1,
+"planeBounds": {
+"left": -0.03964497041420119,
+"bottom": -0.047337278106508875,
+"right": 1.0396449704142012,
+"top": 0.672189349112426
+},
+"atlasBounds": {
+"left": 70.5,
+"bottom": 30.5,
+"right": 127.5,
+"top": 68.5
+}
+}
+],
+"kerning": []
+}

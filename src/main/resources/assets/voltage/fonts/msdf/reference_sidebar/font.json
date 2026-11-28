@@ -1,0 +1,182 @@
+{
+"atlas": {
+"type": "mtsdf",
+"distanceRange": 10,
+"distanceRangeMiddle": 0,
+"size": 405.75,
+"width": 1024,
+"height": 1024,
+"yOrigin": "bottom"
+},
+"metrics": {
+"emSize": 1,
+"lineHeight": 1,
+"ascender": 0.9,
+"descender": -0.1,
+"underlineY": 0,
+"underlineThickness": 0
+},
+"glyphs": [
+{
+"unicode": 65,
+"advance": 1,
+"planeBounds": {
+"left": -0.012398336414048024,
+"bottom": 0.22057917436845348,
+"right": 0.697398336414048,
+"top": 0.9131238447319777
+},
+"atlasBounds": {
+"left": 0.5,
+"bottom": 418.5,
+"right": 288.5,
+"top": 699.5
+}
+},
+{
+"unicode": 66,
+"advance": 1,
+"planeBounds": {
+"left": -0.01257547751078248,
+"bottom": 0.15650030807147258,
+"right": 0.6725754775107826,
+"top": 0.8342575477510782
+},
+"atlasBounds": {
+"left": 0.5,
+"bottom": 142.5,
+"right": 278.5,
+"top": 417.5
+}
+},
+{
+"unicode": 67,
+"advance": 1,
+"planeBounds": {
+"left": -0.013000616142945141,
+"bottom": 0.23043746149106595,
+"right": 0.6130006161429452,
+"top": 0.8293284041897719
+},
+"atlasBounds": {
+"left": 599.5,
+"bottom": 780.5,
+"right": 853.5,
+"top": 1023.5
+}
+},
+{
+"unicode": 68,
+"advance": 1,
+"planeBounds": {
+"left": -0.012335181762168813,
+"bottom": 0.13185459026494148,
+"right": 0.5323351817621689,
+"top": 0.8342575477510783
+},
+"atlasBounds": {
+"left": 599.5,
+"bottom": 494.5,
+"right": 820.5,
+"top": 779.5
+}
+},
+{
+"unicode": 69,
+"advance": 1,
+"planeBounds": {
+"left": -0.012689463955637689,
+"bottom": 0.23043746149106595,
+"right": 0.48268946395563767,
+"top": 0.7282809611829943
+},
+"atlasBounds": {
+"left": 324.5,
+"bottom": 0.5,
+"right": 525.5,
+"top": 202.5
+}
+},
+{
+"unicode": 70,
+"advance": 1,
+"planeBounds": {
+"left": -0.012760320394331472,
+"bottom": 0.10720887245841035,
+"right": 0.4727603203943314,
+"top": 0.8736906962415281
+},
+"atlasBounds": {
+"left": 599.5,
+"bottom": 182.5,
+"right": 796.5,
+"top": 493.5
+}
+},
+{
+"unicode": 71,
+"advance": 1,
+"planeBounds": {
+"left": -0.012717190388170046,
+"bottom": 0.10720887245841035,
+"right": 0.65271719038817,
+"top": 0.7923598274799754
+},
+"atlasBounds": {
+"left": 324.5,
+"bottom": 469.5,
+"right": 594.5,
+"top": 747.5
+}
+},
+{
+"unicode": 72,
+"advance": 1,
+"planeBounds": {
+"left": -0.012646333949476266,
+"bottom": 0.1614294516327788,
+"right": 0.6626463339494763,
+"top": 0.8391866913123845
+},
+"atlasBounds": {
+"left": 324.5,
+"bottom": 748.5,
+"right": 598.5,
+"top": 1023.5
+}
+},
+{
+"unicode": 73,
+"advance": 1,
+"planeBounds": {
+"left": -0.013028342575477499,
+"bottom": 0.10227972889710413,
+"right": 0.7830283425754775,
+"top": 0.8983364140480592
+},
+"atlasBounds": {
+"left": 0.5,
+"bottom": 700.5,
+"right": 323.5,
+"top": 1023.5
+}
+},
+{
+"unicode": 74,
+"advance": 1,
+"planeBounds": {
+"left": -0.012323475046210708,
+"bottom": 0.18607516943930993,
+"right": 0.6383234750462107,
+"top": 0.8391866913123845
+},
+"atlasBounds": {
+"left": 324.5,
+"bottom": 203.5,
+"right": 588.5,
+"top": 468.5
+}
+}
+],
+"kerning": []
+}

@@ -1,0 +1,117 @@
+{
+  "atlas": {
+    "type": "msdf",
+    "distanceRange": 16,
+    "size": 64,
+    "width": 768,
+    "height": 128,
+    "yOrigin": "bottom"
+  },
+  "metrics": {
+    "emSize": 1,
+    "lineHeight": 1,
+    "ascender": 1,
+    "descender": 0,
+    "underlineY": -0.1,
+    "underlineThickness": 0.05
+  },
+  "glyphs": [
+    {
+      "unicode": 57344,
+      "advance": 1.0,
+      "planeBounds": {
+        "left": 0.0,
+        "bottom": 0.0,
+        "right": 1.0,
+        "top": 1.0
+      },
+      "atlasBounds": {
+        "left": 0,
+        "bottom": 0.0,
+        "right": 128,
+        "top": 128
+      }
+    },
+    {
+      "unicode": 57345,
+      "advance": 1.0,
+      "planeBounds": {
+        "left": 0.0,
+        "bottom": 0.0,
+        "right": 1.0,
+        "top": 1.0
+      },
+      "atlasBounds": {
+        "left": 128,
+        "bottom": 0.0,
+        "right": 256,
+        "top": 128
+      }
+    },
+    {
+      "unicode": 57346,
+      "advance": 1.0,
+      "planeBounds": {
+        "left": 0.0,
+        "bottom": 0.0,
+        "right": 1.0,
+        "top": 1.0
+      },
+      "atlasBounds": {
+        "left": 256,
+        "bottom": 0.0,
+        "right": 384,
+        "top": 128
+      }
+    },
+    {
+      "unicode": 57347,
+      "advance": 1.0,
+      "planeBounds": {
+        "left": 0.0,
+        "bottom": 0.0,
+        "right": 1.0,
+        "top": 1.0
+      },
+      "atlasBounds": {
+        "left": 384,
+        "bottom": 0.0,
+        "right": 512,
+        "top": 128
+      }
+    },
+    {
+      "unicode": 57348,
+      "advance": 1.0,
+      "planeBounds": {
+        "left": 0.0,
+        "bottom": 0.0,
+        "right": 1.0,
+        "top": 1.0
+      },
+      "atlasBounds": {
+        "left": 512,
+        "bottom": 0.0,
+        "right": 640,
+        "top": 128
+      }
+    },
+    {
+      "unicode": 57349,
+      "advance": 1.0,
+      "planeBounds": {
+        "left": 0.0,
+        "bottom": 0.0,
+        "right": 1.0,
+        "top": 1.0
+      },
+      "atlasBounds": {
+        "left": 640,
+        "bottom": 0.0,
+        "right": 768,
+        "top": 128
+      }
+    }
+  ],
+  "kerning": []
+}
