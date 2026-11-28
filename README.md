@@ -12,6 +12,12 @@ Client-side utility mod for Minecraft 26.2 on Fabric.
 
 </div>
 
+## Screenshots
+
+| | |
+|---|---|
+| ![In-game HUD with watermark, target info and music player](docs/screenshots/photo1.jpg) | ![In-game HUD with keybinds, effects and ESP](docs/screenshots/photo2.jpg) |
+
 ## Requirements
 
 - Minecraft 26.2
